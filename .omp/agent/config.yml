@@ -1,0 +1,36 @@
+modelRoles:
+  default: synthetic/hf:moonshotai/Kimi-K3.1-Pro
+symbolPreset: unicode
+composer:
+  shape: claude
+theme:
+  dark: titanium
+update:
+  auto: false
+setupVersion: 3
+extendedContext: true
+statusLine:
+  leftSegments:
+    - pi
+    - vim
+    - model
+    - mode
+    - collab
+    - stream
+    - status
+    - git
+    - pr
+    - context_pct
+    - cost
+  preset: custom
+  rightSegments:
+    - session_name
+  showHookStatus: false
+bash:
+  enabled: true
+github:
+  enabled: true
+tts:
+  localVoice: af_heart
+dev:
+  autoqaConsent: granted
